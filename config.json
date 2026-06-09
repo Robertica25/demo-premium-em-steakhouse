@@ -1,0 +1,61 @@
+{
+  "business_name": "eM Steakhouse",
+  "tagline": "Steaks & seafood în inima Bucureștiului",
+  "hero_title": "Carne la grătar,<br>gătită cu <em>pasiune</em>",
+  "hero_label": "Steakhouse premium · București",
+  "hero_subtitle": "Bucăți alese de carne maturată, fructe de mare proaspete și o atmosferă pe măsură. Rezervă o seară memorabilă.",
+  "meta_description": "eM Steakhouse — restaurant premium din București (Sector 4). Steak-uri din carne maturată, fructe de mare proaspete și vinuri alese. Rezervări la 0788 472 725.",
+  "meta_keywords": "steakhouse bucuresti, restaurant premium bucuresti, carne maturata, fructe de mare, rezervare restaurant sector 4, eM Steakhouse",
+  "site_url": "https://emsteakhouse.ro",
+  "favicon_url": "/favicon.ico",
+  "og_image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80",
+  "schema_type": "Restaurant",
+  "price_range": "$$$",
+  "city": "București",
+  "primary_color": "#c9a96e",
+  "bg_color": "#08080a",
+  "text_color": "#f3efe7",
+  "phone": "0788 472 725",
+  "email": "rezervari@emsteakhouse.ro",
+  "address": "Strada Piscului 16, Sector 4, București",
+  "cta_text": "Rezervă o masă",
+  "contact_title": "Rezervă o seară memorabilă",
+  "contact_subtitle": "Sună-ne pentru rezervări sau evenimente private. Te așteptăm cu cele mai bune preparate.",
+  "form_endpoint": "https://api.web3forms.com/submit",
+  "form_access_key": "INLOCUIESTE_CU_CHEIA_WEB3FORMS",
+  "services": [
+    { "icon": "🥩", "name": "Steak Premium", "desc": "Carne maturată, gătită la perfecțiune pe grătar, după gustul tău." },
+    { "icon": "🦞", "name": "Fructe de mare", "desc": "Selecție proaspătă de pește și fructe de mare, în fiecare zi." },
+    { "icon": "🍷", "name": "Vinuri alese", "desc": "Carte de vinuri atent selecționată, pentru a completa fiecare fel." },
+    { "icon": "🎉", "name": "Evenimente private", "desc": "Spațiu dedicat pentru aniversări, cine de business și ocazii speciale." }
+  ],
+  "stats": [
+    { "value": "4.3", "label": "Rating Google" },
+    { "value": "100%", "label": "Carne maturată" },
+    { "value": "7/7", "label": "Deschis zilnic" },
+    { "value": "20+", "label": "Preparate la grătar" }
+  ],
+  "clients": [
+    { "name": "Steaks" }, { "name": "Seafood" }, { "name": "Vinuri" }, { "name": "Grătar" }, { "name": "Evenimente" }
+  ],
+  "about_title": "Pasiune pentru carne, atenție la detaliu",
+  "about_text": "La eM Steakhouse credem că o masă bună începe cu ingrediente excelente. Selectăm cu grijă fiecare bucată de carne și o gătim cu respect pentru gust și tradiție, într-o atmosferă caldă și premium.",
+  "about_initial": "eM",
+  "about_badge_value": "4.3★",
+  "about_badge_label": "pe Google",
+  "testimonials": [
+    { "name": "Andrei R.", "role": "Client", "text": "Cel mai bun steak pe care l-am mâncat în București. Atmosferă superbă și servire impecabilă." },
+    { "name": "Cristina M.", "role": "Client", "text": "Am sărbătorit aici aniversarea. Mâncare excelentă, vinuri pe măsură. Revenim sigur." },
+    { "name": "Vlad P.", "role": "Client", "text": "Fructe de mare proaspete și un grătar la care te întorci. Recomand cu încredere." }
+  ],
+  "faq": [
+    { "question": "Cum rezerv o masă?", "answer": "Cel mai simplu prin telefon, la 0788 472 725. Îți confirmăm disponibilitatea pe loc." },
+    { "question": "Organizați evenimente private?", "answer": "Da, găzduim cine private, aniversări și evenimente de business. Spune-ne data și numărul de persoane." },
+    { "question": "Aveți și fructe de mare?", "answer": "Da, pe lângă steak-uri oferim o selecție proaspătă de pește și fructe de mare." },
+    { "question": "Se poate comanda la pachet?", "answer": "Da, multe preparate sunt disponibile și prin platformele de livrare. Întreabă-ne ce e disponibil." }
+  ],
+  "footer_tagline": "Steaks & seafood. Gătite cu pasiune, servite cu stil.",
+  "social_instagram": "#",
+  "social_behance": "#",
+  "social_linkedin": "#"
+}
